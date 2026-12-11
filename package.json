@@ -18,7 +18,7 @@
     "start": "next start -p ${PORT:=3000}"
   },
   "dependencies": {
-    "@apollo/client": "3.14.1",
+    "@apollo/client": "4.3.10",
     "date-fns": "4.4.0",
     "dotenv": "18.0.10",
     "fuse.js": "7.5.0",
